@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": 23,
-  "updated": "2026-12-01T13:47:41.609Z",
+  "version": 24,
+  "updated": "2026-12-02T14:48:44.590Z",
   "channels": [
     {
       "id": "tvperu",
@@ -496,7 +496,7 @@
         "id": "cajamarcatv"
       },
       "health": {
-        "fails": 12,
+        "fails": 13,
         "lastOk": "2026-11-17T17:10:00.000Z"
       }
     },
