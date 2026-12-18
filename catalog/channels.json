@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": 52,
-  "updated": "2026-12-17T21:43:18.036Z",
+  "version": 53,
+  "updated": "2026-12-18T03:39:57.332Z",
   "channels": [
     {
       "id": "tvperu",
@@ -129,11 +129,11 @@
       "active": true,
       "candidates": [
         {
-          "url": "http://45.171.108.253:8888/PANAMERICANA/index.m3u8",
+          "url": "http://190.93.224.42/PANAMERICANA/index.m3u8",
           "type": "hls"
         },
         {
-          "url": "http://190.93.224.42/PANAMERICANA/index.m3u8",
+          "url": "http://45.171.108.253:8888/PANAMERICANA/index.m3u8",
           "type": "hls"
         },
         {
@@ -500,7 +500,7 @@
         "id": "cajamarcatv"
       },
       "health": {
-        "fails": 40,
+        "fails": 41,
         "lastOk": "2026-11-17T17:10:00.000Z"
       }
     },
