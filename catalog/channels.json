@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": 77,
-  "updated": "2026-12-25T04:16:19.479Z",
+  "version": 78,
+  "updated": "2026-12-25T12:57:04.866Z",
   "channels": [
     {
       "id": "tvperu",
@@ -115,7 +115,7 @@
         "id": "atv"
       },
       "health": {
-        "fails": 0,
+        "fails": 1,
         "lastOk": "2026-11-17T17:10:00.000Z"
       }
     },
@@ -196,8 +196,8 @@
         "id": "willax"
       },
       "health": {
-        "fails": 1,
-        "lastOk": "2026-11-17T17:10:00.000Z"
+        "fails": 0,
+        "lastOk": "2026-12-25T12:57:04.865Z"
       }
     },
     {
@@ -223,7 +223,7 @@
         "id": "exitosa"
       },
       "health": {
-        "fails": 0,
+        "fails": 1,
         "lastOk": "2026-11-17T17:10:00.000Z"
       }
     },
@@ -246,7 +246,7 @@
         "id": "tvperunoticias"
       },
       "health": {
-        "fails": 1,
+        "fails": 2,
         "lastOk": "2026-11-17T17:10:00.000Z"
       }
     },
@@ -500,7 +500,7 @@
         "id": "cajamarcatv"
       },
       "health": {
-        "fails": 65,
+        "fails": 66,
         "lastOk": "2026-11-17T17:10:00.000Z"
       }
     },
