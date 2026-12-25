@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": 76,
-  "updated": "2026-12-24T22:25:55.817Z",
+  "version": 77,
+  "updated": "2026-12-25T04:16:19.479Z",
   "channels": [
     {
       "id": "tvperu",
@@ -102,11 +102,11 @@
       "active": true,
       "candidates": [
         {
-          "url": "http://190.93.224.42/ATV/index.m3u8",
+          "url": "https://cablered.iptvperu.tv:1936/cablered/atv.stream/playlist.m3u8",
           "type": "hls"
         },
         {
-          "url": "https://cablered.iptvperu.tv:1936/cablered/atv.stream/playlist.m3u8",
+          "url": "http://190.93.224.42/ATV/index.m3u8",
           "type": "hls"
         }
       ],
@@ -196,7 +196,7 @@
         "id": "willax"
       },
       "health": {
-        "fails": 0,
+        "fails": 1,
         "lastOk": "2026-11-17T17:10:00.000Z"
       }
     },
@@ -210,11 +210,11 @@
       "active": true,
       "candidates": [
         {
-          "url": "http://190.93.224.42/EXITOSA/index.m3u8",
+          "url": "http://187.102.210.46/EXITOSA/index.m3u8",
           "type": "hls"
         },
         {
-          "url": "http://187.102.210.46/EXITOSA/index.m3u8",
+          "url": "http://190.93.224.42/EXITOSA/index.m3u8",
           "type": "hls"
         }
       ],
@@ -246,7 +246,7 @@
         "id": "tvperunoticias"
       },
       "health": {
-        "fails": 0,
+        "fails": 1,
         "lastOk": "2026-11-17T17:10:00.000Z"
       }
     },
@@ -500,7 +500,7 @@
         "id": "cajamarcatv"
       },
       "health": {
-        "fails": 64,
+        "fails": 65,
         "lastOk": "2026-11-17T17:10:00.000Z"
       }
     },
