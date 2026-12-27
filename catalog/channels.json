@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": 82,
-  "updated": "2026-12-26T21:18:12.064Z",
+  "version": 83,
+  "updated": "2026-12-27T03:54:53.140Z",
   "channels": [
     {
       "id": "tvperu",
@@ -169,7 +169,7 @@
         "id": "canaln"
       },
       "health": {
-        "fails": 1,
+        "fails": 2,
         "lastOk": "2026-11-19T05:34:02.496Z"
       }
     },
@@ -454,7 +454,7 @@
         "id": "qosqo"
       },
       "health": {
-        "fails": 2,
+        "fails": 3,
         "lastOk": "2026-12-23T04:30:00.449Z"
       }
     },
@@ -500,7 +500,7 @@
         "id": "cajamarcatv"
       },
       "health": {
-        "fails": 70,
+        "fails": 71,
         "lastOk": "2026-11-17T17:10:00.000Z"
       }
     },
