@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "version": 91,
-  "updated": "2026-12-30T04:38:51.736Z",
+  "version": 92,
+  "updated": "2026-12-30T13:32:49.944Z",
   "channels": [
     {
       "id": "tvperu",
@@ -115,7 +115,7 @@
         "id": "atv"
       },
       "health": {
-        "fails": 0,
+        "fails": 1,
         "lastOk": "2026-12-26T21:18:12.063Z"
       }
     },
@@ -246,7 +246,7 @@
         "id": "tvperunoticias"
       },
       "health": {
-        "fails": 0,
+        "fails": 1,
         "lastOk": "2026-12-26T21:18:12.064Z"
       }
     },
@@ -500,7 +500,7 @@
         "id": "cajamarcatv"
       },
       "health": {
-        "fails": 79,
+        "fails": 80,
         "lastOk": "2026-11-17T17:10:00.000Z"
       }
     },
